@@ -6,7 +6,7 @@ snapshot_kind: text
 {
   "properties": {
     "i16": {
-      "format": "u-int16",
+      "format": "uint16",
       "type": "string"
     },
     "i8": {
@@ -14,19 +14,19 @@ snapshot_kind: text
       "type": "string"
     },
     "ui16": {
-      "format": "u-int16",
+      "format": "uint16",
       "type": "string"
     },
     "ui32": {
-      "format": "u-int32",
+      "format": "uint32",
       "type": "string"
     },
     "ui64": {
-      "format": "u-int64",
+      "format": "uint64",
       "type": "string"
     },
     "ui8": {
-      "format": "u-int8",
+      "format": "uint8",
       "type": "string"
     }
   },
